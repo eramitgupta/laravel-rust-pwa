@@ -2,7 +2,7 @@
 
 mod common;
 
-use common::{UPDATE_MANIFEST, public_path, write_public, written_manifest};
+use common::{UPDATE_MANIFEST, write_public, written_manifest};
 use erag_pwa::{
     Config, DisplayMode, DisplayOverride, FormFactor, IconPurpose, ManifestIcon, Orientation, Screenshot, Shortcut,
     TextDirection,
@@ -287,6 +287,7 @@ async fn save_replaces_an_existing_manifest() -> laravel::Result<()> {
 #[cfg(unix)]
 #[laravel::test(app = common::create)]
 async fn save_fails_when_the_public_directory_is_not_writable() {
+    use common::public_path;
     use std::os::unix::fs::PermissionsExt;
 
     let public = public_path("");
