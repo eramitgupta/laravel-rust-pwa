@@ -7,6 +7,7 @@ authors = ["Er Amiit Gupta <info.eramitgupta@gmail.com>"]
 description = "Progressive Web App support for Laravel for Rust applications: manifest, service worker, offline page and install button"
 license = "MIT"
 repository = "https://github.com/eramitgupta/laravel-rust-pwa"
+homepage = "https://erag.in/laravel-rust-pwa/"
 documentation = "https://docs.rs/laravel-rust-pwa"
 readme = "README.md"
 keywords = ["laravel", "pwa", "service-worker", "manifest", "offline"]

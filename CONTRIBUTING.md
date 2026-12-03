@@ -36,6 +36,12 @@ Thanks for your interest in contributing to **Laravel PWA for Rust**! Contributi
 - Follow the [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/). Public types implement `Debug`, and expected failures return errors instead of panicking.
 - Keep `Cargo.lock` committed so CI is reproducible.
 
+## Documentation
+
+The guides live on the website, at [erag.in/laravel-rust-pwa](https://erag.in/laravel-rust-pwa/), in the `laravel-rust-pwa` folder of the [erag.in repository](https://github.com/eramitgupta/erag). This repository has no `docs/` folder.
+
+- A change to a setting, the routes, the command, the service worker or the public API needs a matching update to the guides in the erag.in repository. Open that pull request alongside this one.
+
 ## The service worker
 
 `resources/sw.js` is the service worker's template. `src/service_worker.rs` fills in the cache version, the offline page's URL and the precached URLs. The cache version includes the crate version, so release any change to the template as a new version: applications then install the new worker and drop the old caches.
