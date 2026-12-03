@@ -1,0 +1,50 @@
+[package]
+name = "laravel-rust-pwa"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+authors = ["Er Amiit Gupta <info.eramitgupta@gmail.com>"]
+description = "Progressive Web App support for Laravel for Rust applications: manifest, service worker, offline page and install button"
+license = "MIT"
+repository = "https://github.com/eramitgupta/laravel-rust-pwa"
+documentation = "https://docs.rs/laravel-rust-pwa"
+readme = "README.md"
+keywords = ["laravel", "pwa", "service-worker", "manifest", "offline"]
+categories = ["web-programming"]
+include = [
+    "/src/",
+    "/resources/",
+    "/tests/",
+    "/README.md",
+    "/LICENSE.md",
+    "/CHANGELOG.md",
+    "/CONTRIBUTING.md",
+    "/SECURITY.md",
+    "/Cargo.lock",
+]
+
+[lib]
+name = "erag_pwa"
+
+[features]
+default = ["templates"]
+# The `pwa_scripts()` template function. Without it, `erag_pwa::scripts()` returns the same HTML.
+templates = ["laravel-rust/minijinja"]
+
+[dependencies]
+laravel-rust = { version = "0.1", default-features = false }
+
+[dev-dependencies]
+laravel-rust = { version = "0.1", default-features = false, features = ["minijinja"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = "thin"
+strip = true
