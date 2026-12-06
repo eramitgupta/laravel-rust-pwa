@@ -4,6 +4,23 @@ All notable changes to `laravel-rust-pwa` will be documented in this file.
 
 ## Unreleased
 
+## 0.0.2 - 2026-12-06
+
+### Changed
+
+- **Breaking:** requires Laravel for Rust 0.2 (`laravel-rust` 0.2), still with its `minijinja` feature. Applications still on `laravel-rust` 0.1 keep using 0.0.1. The package's API, configuration and behaviour are unchanged: it doesn't use `laravel::db::migrations!`, the one API that 0.2 changed.
+
+### Upgrading
+
+1. Upgrade your application to `laravel-rust` 0.2 first, with the [Laravel for Rust upgrade guide](https://github.com/laravel/rust-framework/blob/0.x/docs/upgrade.md).
+2. Change the package's version in `Cargo.toml` to `"0.0.2"`, or run `cargo add laravel-rust-pwa@0.0.2`. Cargo never moves a `"0.0.1"` requirement to 0.0.2 by itself. No code, configuration or view changes are needed.
+
+### Documentation
+
+- The documentation link on crates.io now points to [erag.in/laravel-rust-pwa](https://erag.in/laravel-rust-pwa/), and the README no longer links to docs.rs.
+
+## 0.0.1 - 2026-12-03
+
 ### Added
 
 - `PwaServiceProvider` and a `Config` section read from `PWA_*` variables, for Laravel for Rust (`laravel-rust` 0.1). No dependencies beyond `laravel-rust` and the standard library.

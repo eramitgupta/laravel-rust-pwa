@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-pwa"
-version = "0.0.1"
+version = "0.0.2"
 edition = "2024"
 rust-version = "1.99"
 authors = ["Er Amiit Gupta <info.eramitgupta@gmail.com>"]
@@ -8,7 +8,7 @@ description = "Progressive Web App support for Laravel for Rust applications: ma
 license = "MIT"
 repository = "https://github.com/eramitgupta/laravel-rust-pwa"
 homepage = "https://erag.in/laravel-rust-pwa/"
-documentation = "https://docs.rs/laravel-rust-pwa"
+documentation = "https://erag.in/laravel-rust-pwa/"
 readme = "README.md"
 keywords = ["laravel", "pwa", "service-worker", "manifest", "offline"]
 categories = ["web-programming"]
@@ -33,10 +33,10 @@ default = ["templates"]
 templates = ["laravel-rust/minijinja"]
 
 [dependencies]
-laravel-rust = { version = "0.1", default-features = false }
+laravel-rust = { version = "0.2", default-features = false }
 
 [dev-dependencies]
-laravel-rust = { version = "0.1", default-features = false, features = ["minijinja"] }
+laravel-rust = { version = "0.2", default-features = false, features = ["minijinja"] }
 
 [lints.rust]
 unsafe_code = "forbid"

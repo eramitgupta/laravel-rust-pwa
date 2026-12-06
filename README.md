@@ -4,13 +4,12 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/eramitgupta/laravel-rust-pwa/ci.yml?branch=main&label=CI)](https://github.com/eramitgupta/laravel-rust-pwa/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/laravel-rust-pwa)](https://crates.io/crates/laravel-rust-pwa)
-[![docs.rs](https://img.shields.io/docsrs/laravel-rust-pwa)](https://docs.rs/laravel-rust-pwa)
 [![Rust 1.99+](https://img.shields.io/crates/msrv/laravel-rust-pwa)](https://github.com/eramitgupta/laravel-rust-pwa/blob/main/Cargo.toml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/eramitgupta/laravel-rust-pwa/blob/main/LICENSE.md)
 
 One service provider and one template function give your application a web app manifest, a service worker, an offline page, an install button and an update prompt. Browsers can then install it on phones and desktops, and it keeps working without a connection.
 
-**[Documentation](https://erag.in/laravel-rust-pwa/)** · [crates.io](https://crates.io/crates/laravel-rust-pwa) · [docs.rs](https://docs.rs/laravel-rust-pwa) · [Changelog](https://github.com/eramitgupta/laravel-rust-pwa/blob/main/CHANGELOG.md)
+**[Documentation](https://erag.in/laravel-rust-pwa/)** · [crates.io](https://crates.io/crates/laravel-rust-pwa) · [Changelog](https://github.com/eramitgupta/laravel-rust-pwa/blob/main/CHANGELOG.md)
 
 ## Features
 
@@ -25,7 +24,7 @@ One service provider and one template function give your application a web app m
 ## Requirements
 
 - Rust 1.99 or newer
-- A Laravel for Rust application on `laravel-rust` 0.1, with its `minijinja` feature, which is on by default
+- A Laravel for Rust application on `laravel-rust` 0.2, with its `minijinja` feature, which is on by default
 - HTTPS in production. Browsers only run service workers on secure pages; `localhost` counts as secure during development.
 
 ## Installation
