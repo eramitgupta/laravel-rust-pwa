@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-pwa"
-version = "0.0.2"
+version = "0.0.3"
 edition = "2024"
 rust-version = "1.99"
 authors = ["Er Amiit Gupta <info.eramitgupta@gmail.com>"]
@@ -33,10 +33,10 @@ default = ["templates"]
 templates = ["laravel-rust/minijinja"]
 
 [dependencies]
-laravel-rust = { version = "0.2", default-features = false }
+laravel-rust = { version = "0.3", default-features = false }
 
 [dev-dependencies]
-laravel-rust = { version = "0.2", default-features = false, features = ["minijinja"] }
+laravel-rust = { version = "0.3", default-features = false, features = ["minijinja"] }
 
 [lints.rust]
 unsafe_code = "forbid"

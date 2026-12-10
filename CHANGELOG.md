@@ -4,6 +4,17 @@ All notable changes to `laravel-rust-pwa` will be documented in this file.
 
 ## Unreleased
 
+## 0.0.3 - 2026-12-10
+
+### Changed
+
+- **Breaking:** requires Laravel for Rust 0.3 (`laravel-rust` 0.3), still with its `minijinja` feature. Applications still on `laravel-rust` 0.2 keep using 0.0.2. The package's API, configuration and behaviour are unchanged: it uses neither the database API nor the CSRF response that 0.3 changed.
+
+### Upgrading
+
+1. Upgrade your application to `laravel-rust` 0.3 first, with the [Laravel for Rust upgrade guide](https://github.com/laravel/rust-framework/blob/0.x/docs/upgrade.md).
+2. Change the package's version in `Cargo.toml` to `"0.0.3"`, or run `cargo add laravel-rust-pwa@0.0.3`. Cargo never moves a `"0.0.2"` requirement to 0.0.3 by itself. No code, configuration or view changes are needed.
+
 ## 0.0.2 - 2026-12-06
 
 ### Changed

@@ -24,7 +24,7 @@ One service provider and one template function give your application a web app m
 ## Requirements
 
 - Rust 1.99 or newer
-- A Laravel for Rust application on `laravel-rust` 0.2, with its `minijinja` feature, which is on by default
+- A Laravel for Rust application on `laravel-rust` 0.3, with its `minijinja` feature, which is on by default
 - HTTPS in production. Browsers only run service workers on secure pages; `localhost` counts as secure during development.
 
 ## Installation
