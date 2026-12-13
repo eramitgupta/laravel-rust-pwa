@@ -161,7 +161,7 @@ Please review [the security policy](https://github.com/eramitgupta/laravel-rust-
 
 ## Credits
 
-- [Er Amiit Gupta](https://github.com/eramitgupta)
+- [Er Amit Gupta](https://github.com/eramitgupta)
 - [All Contributors](https://github.com/eramitgupta/laravel-rust-pwa/graphs/contributors)
 
 ## License
